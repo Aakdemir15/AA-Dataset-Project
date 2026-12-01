@@ -1,5 +1,7 @@
 Visualization
 
+<img width="1200" height="840" alt="sleep_plot" src="https://github.com/user-attachments/assets/4348e48c-b14f-43f2-b3d9-881cb37a7fb6" />
+
 Hours slept by type of day
 
 Each dot is one night of sleep. The black line is the average for each group. School nights are Monday to Friday and weekend nights are Saturday and Sunday. I chose a dot plot instead of a bar chart because I only have 14 nights, and a dot plot shows every night instead of hiding them inside an average. It shows that my school night sleep is more spread out, from about 7 to 10 hours, while my weekend sleep is bunched near 8 hours with one low night of 6.9 hours.
